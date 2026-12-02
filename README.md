@@ -1,6 +1,6 @@
 # Pulse-width-modulation-PWM-generator
 An 8 bit PWM signal generator. The pulse width is controlled by an 8-bit duty_cycle input an an enable signal.
-Module's and their descriptions:
+## Module's and their descriptions:
 1) pwm_counter: Provides the circuit's time base by generating a constantly repeating 0-255 digital ramp that defines the PWM period.
 2) pwm_generator: Compares the counter and duty cycle values to generate the PWM signal when enabled.
 3) PWM_top: integrates the both counter and generator modules using structural modelling.
